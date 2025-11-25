@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mgmap-lite"
+version = "0.1.0"
+description = "Minimal standalone MGMap training/inference skeleton"
+readme = "README.md"
+authors = [{name = "MGMap Contributors"}]
+requires-python = ">=3.8"
+dependencies = [
+    "torch>=1.10",
+    "mmcv-lite>=1.7.2",
+    "numpy",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

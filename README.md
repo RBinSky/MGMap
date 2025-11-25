@@ -34,6 +34,14 @@ We propose MGMap, a mask-guided approach that effectively highlights the informa
 - [Prepare Dataset](./docs/prepare_dataset.md)
 - [Train and Eval](./docs/train_eval.md)
 
+## Standalone MGMap-lite
+
+This repository now contains a minimal, self-contained MGMap-lite stack under `src/` with configs in `configs/` and scripts in `tools/`. The goal is to provide a lightweight training/inference path without depending on the full MMDetection3D stack.
+
+- Use `configs/mgmap_minimal.py` to train a tiny synthetic example: `python tools/train.py configs/mgmap_minimal.py`.
+- Run inference on the saved checkpoint: `python tools/test.py configs/mgmap_minimal.py work_dirs/mgmap_minimal.pth`.
+- The lightweight registries, dataset, and model live in `src/mgmap/`.
+
 
 ## Quantitative Results
 
